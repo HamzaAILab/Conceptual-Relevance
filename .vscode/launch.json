@@ -1,0 +1,7 @@
+{
+ "version":"0.2.0",
+ "configurations":[
+  {"name":"CR dashboard","type":"debugpy","request":"launch","program":"${workspaceFolder}/dashboard.py","console":"integratedTerminal"},
+  {"name":"CR experiments","type":"debugpy","request":"launch","module":"src.train","console":"integratedTerminal"}
+ ]
+}
