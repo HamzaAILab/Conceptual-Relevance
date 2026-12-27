@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "Please cite the ICCS 2021 paper when using this reconstruction."
+title: "Conceptual Relevance Index (CR)"
+authors:
+  - name: Hamza AI Lab
+repository-code: "https://github.com/HamzaAILab/Conceptual-Relevance"
+preferred-citation:
+  type: conference-paper
+  title: "Conceptual Relevance Index for Identifying Actionable Formal Concepts"
+  authors:
+    - family-names: Ibrahim
+      given-names: Mohamed-Hamza
+    - family-names: Missaoui
+      given-names: Rokia
+    - family-names: Vaillancourt
+      given-names: Jean
+  collection-title: "Graph-Based Representation and Reasoning"
+  year: 2021
+  start: 119
+  end: 126
+  doi: "10.1007/978-3-030-86982-3_9"

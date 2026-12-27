@@ -1,0 +1,16 @@
+seed: 42
+reference_fraction: 0.5
+activation: arithmetic
+methods: [cr, stability_in, stability_ex]
+timing_passes: 1
+max_concepts: 100000
+dummy_patterns: 12
+# Expected statistics are for reporting only. Timings are approximate milliseconds.
+# target = [lattice size, shared intents, CR r, stability r, CR ms, stability ms]
+datasets:
+  Dirichlet: {file: Dirichlet.ctx, shape: [2000, 15], target: [18166, 2903, 0.9996, 0.9865, 0.60, 1.40]}
+  Coin-Toss: {file: Cointoss-1.ctx, shape: [793, 10], target: [913, 645, 1.0, 0.9994, 1.20, 2.50]}
+  LinkedIn: {file: LinkedIn.ctx, shape: [1269, 34], target: [4847, 1473, 0.9967, 0.8491, 8.0, 35.0]}
+  Diagnosis: {file: Diagnosis.ctx, shape: [120, 17], target: [88, 81, 0.9997, 0.9831, 1.0, 2.0]}
+  PediaLanguages: {file: PediaLanguages.ctx, shape: [316, 169], target: [188, 22, 0.9675, 0.6254, 0.50, 1.80]}
+  Dolphins: {file: Dolphins.ctx, shape: [62, 62], target: [282, 16, 1.0, 0.8352, 0.022, 0.048]}

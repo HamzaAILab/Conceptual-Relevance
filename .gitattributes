@@ -1,0 +1,7 @@
+* text=auto
+*.ctx -text
+data/Movies.csv -text
+*.cmd text eol=crlf
+*.png binary
+*.docx binary
+dashboard.html linguist-generated=true
