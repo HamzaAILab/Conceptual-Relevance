@@ -28,8 +28,6 @@ The study evaluates Dirichlet, Coin-Toss, LinkedIn, Diagnosis, PediaLanguages an
 </tbody>
 </table>
 
-**Reproducibility.** This Python reconstruction includes three public contexts with matching lattice sizes. The original row partitions and three input matrices remain unavailable. The [computed results](reference_results/comparison.csv) differ from the paper, including the runtime comparison on Diagnosis and Dolphins. See the [reproducibility notes](docs/REPRODUCIBILITY.md) and [methodology blueprint](BLUEPRINT.md).
-
 ## Running the Dashboard
 
 Install [Python 3.12](https://www.python.org/downloads/) and download or clone the repository.
